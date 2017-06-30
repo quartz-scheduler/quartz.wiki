@@ -12,6 +12,10 @@ Quartz is freely usable, licensed under the Apache 2.0 license.
 
 See http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.quartz-scheduler%22[Maven Central]
 
+== What's next?
+
+https://github.com/quartz-scheduler/quartz/wiki/Quartz3Ideas[Quartz 3.x Ideas]
+
 == Latest Releases, Active Branches and Required JDKs
 
 * master (quartz-2.3.x) is the latest 2.3 series development branch. Requires JDK7. Latest release: `quartz-2.3.0` (Apr-2017)
