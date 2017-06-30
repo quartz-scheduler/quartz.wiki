@@ -8,6 +8,11 @@ Quartz is a richly featured, open source job scheduling library that can be inte
 
 Quartz is freely usable, licensed under the Apache 2.0 license.
 
+== Discussion Forums
+
+* https://groups.google.com/forum/#!forum/quartz-scheduler[Users Discussion]
+* https://groups.google.com/forum/#!forum/quartz-scheduler-dev[Developers Discussion]
+
 == Downloads
 
 See http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.quartz-scheduler%22[Maven Central]
