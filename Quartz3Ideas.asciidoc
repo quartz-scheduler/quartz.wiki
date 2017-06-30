@@ -1,0 +1,5 @@
+= Quartz 3.0 Ideas
+
+We will collect all the feature requests and planning ideas on this page for the next Quartz 3.0
+
+- Upgrade use latest JDK8
