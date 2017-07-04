@@ -22,7 +22,7 @@ See http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.quartz-scheduler%22[Ma
 - http://www.quartz-scheduler.org/documentation/quartz-2.2.x/tutorials[Quartz Tutorial]
 - http://www.quartz-scheduler.org/documentation/quartz-2.2.x/examples[Quartz Core Examples]
 - http://www.quartz-scheduler.org/documentation/quartz-2.2.x/configuration[Quartz Configuration Properties Reference]
-- https://github.com/zemian/quartz-zemian-examples[Extra Quartz Examples by Zemian Deng]
+- https://github.com/zemian/quartz-zemian-examples[Extra Quartz Examples]
 
 == Latest Releases, Active Branches and Required JDKs
 
