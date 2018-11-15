@@ -1,6 +1,6 @@
 = Quartz 3.0 Ideas
 
-We will collect all the feature requests and planning ideas on this page for the next Quartz 3.0
+We will collect all the feature requests and planning ideas on this page for the next Quartz 3.0. Feel free to open an Issue to add or discuss any of these items.
 
 - Upgrade to latest JDK8 (Support JDK9/10/11?)
 - Cleanup codebase and keep repository slim with only quartz related code? (Can we remove/move terracotta specific implementation?)
