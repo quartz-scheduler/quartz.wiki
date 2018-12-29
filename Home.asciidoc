@@ -30,9 +30,12 @@ See http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.quartz-scheduler%22[Ma
 * quartz-3.0.x is the 3.0 series development branch. Requires JDK11. Latest release: None (still under dev)
 * quartz-2.4.x is the 2.4 series development branch. Requires JDK8. Latest release: None (still under dev)
 * quartz-2.3.x is the 2.3 series development branch. Requires JDK7. Latest release: `quartz-2.3.0` (Apr-2017)
+
+== Maintenance branches (HOT FIXES ONLY)
+
 * quartz-2.2.x is the 2.2 series maintenance branch. Requires JDK6. Latest release: `quartz-2.2.3` (Apr-2016)
 
-=== Deprecated old branches
+== Deprecated old branches (NO LONGER SUPPORT)
 
 * quartz-2.1.x is the 2.1 series maintenance branch. Requires JDK5. Latest release: `quartz-2.1.7` (Mar-2013)
 * quartz-2.0.x is the 2.0 series maintenance branch. Requires JDK5. Latest release: `quartz-2.0.2` (Jul-2011)
