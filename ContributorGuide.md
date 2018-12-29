@@ -1,4 +1,4 @@
-## Working with Quartz 2.3.x Branch
+## The `./mvnw` will not work on quartz-2.3.x branch
 
 This branch requires JDK7 to compile. If you have not ran at least once with `./mvnw` wrapper script, then using JDK7 might result in a error when downloading Maven Wrapper. The error you might get would look like this:
 
