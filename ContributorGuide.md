@@ -1,5 +1,11 @@
 This document contains tips and notes for developers who want to contribute to Quartz project.
 
+## What is CLA?
+
+Currently the Quartz is owned by Terracotta Inc. It requires all contributors to sign a Contributor Agreement License before we can accept any major change to the code. If you are interested in help us please send us a request and sign this form.
+
+NOTE: If you are submitting a small Pull Request that only has couple lines of code, then we can accept it without the CLA signed.
+
 ## What IDE should I use?
 
 You can use any programmer/text editor that makes you productive. The Quartz project uses Maven build tool, and all the modern Java IDE's support Maven pretty well. However keep in mind that ultimately any code changes must be able to build successful by command line using `./mvnw` script.
