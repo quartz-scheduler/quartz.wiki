@@ -1,5 +1,18 @@
 This document contains tips and notes for developers who want to contribute to Quartz project.
 
+## How can I get started?
+
+You can help in many ways:
+
+* Review our user forums and answer questions
+* Browse our code and give feedback
+* Download our releases and use it to give feedback
+* Review our issues tracker and try to fix some bugs by submitting Pull Request (PR)
+
+## How should I submit PR?
+
+Just like any GitHub project, you can get started by make a fork of our repository in your account, fix some code, commit it to your own repository, and then raise a PR against our repository. You do not need any permission to do so!
+
 ## What is CLA?
 
 Currently the Quartz is owned by Terracotta Inc. It requires all contributors to sign a Contributor Agreement License before we can accept any major change to the code. If you are interested in help us please send us a request and sign this form.
