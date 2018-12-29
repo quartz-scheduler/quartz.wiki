@@ -27,3 +27,35 @@ Exception in thread "main" javax.net.ssl.SSLException: Received fatal alert: pro
 ```
 
 The easiest solution to fix this is to use a newer JDK (8 or 11) to run once with `./mvnw -v`, and let it download the tool first. Then you can switch back to JDK7 to build your quartz.
+
+## The `./mvnw` will not work on quartz-2.2.x branch
+
+If you tried to build on `quartz-2.2.x` branch and get following error:
+
+```
+ZEMIANs-iMac:quartz-2.2.x zemian$ ./mvnw -version
+/Users/zemian/src/quartz/quartz-2.2.x
+Exception in thread "main" java.lang.UnsupportedClassVersionError: org/apache/maven/wrapper/MavenWrapperMain : Unsupported major.minor version 51.0
+	at java.lang.ClassLoader.defineClass1(Native Method)
+	at java.lang.ClassLoader.defineClassCond(ClassLoader.java:631)
+	at java.lang.ClassLoader.defineClass(ClassLoader.java:615)
+	at java.security.SecureClassLoader.defineClass(SecureClassLoader.java:141)
+	at java.net.URLClassLoader.defineClass(URLClassLoader.java:283)
+	at java.net.URLClassLoader.access$000(URLClassLoader.java:58)
+	at java.net.URLClassLoader$1.run(URLClassLoader.java:197)
+	at java.security.AccessController.doPrivileged(Native Method)
+	at java.net.URLClassLoader.findClass(URLClassLoader.java:190)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:306)
+	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:301)
+	at java.lang.ClassLoader.loadClass(ClassLoader.java:247)
+```
+
+The solution can be found in the readme file for that branch:
+
+The quartz-2.2.x branch requires `apache-maven-3.2.5` and JDK6 to compile, but the `mvnw` can only be setup 
+using JDK7 or higher. So either you have to download `apache-maven-3.2.5` and JDK6 manually, or use JDK7 
+or higher to setup `mvnw` like this:
+
+	mvn -N io.takari:maven:wrapper -Dmaven=3.2.5
+
+After this, then you can use `mvnw` wrapper.
