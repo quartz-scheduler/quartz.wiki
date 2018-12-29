@@ -1,6 +1,10 @@
 This document contains tips and notes for developers who want to contribute to Quartz project.
 
-## How/where to fix bugs
+## What IDE should I use?
+
+You can use any programmer/text editor that makes you productive. The Quartz project uses Maven build tool, and all the modern Java IDE's support Maven pretty well. However keep in mind that ultimately any code changes must be able to build successful by command line using `./mvnw` script.
+
+## How/where to fix bugs?
 
 You should fix code for bugs in the lowest current active development branch. For example, the current active branches are:
 
