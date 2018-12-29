@@ -1,5 +1,17 @@
 This document contains tips and notes for developers who want to contribute to Quartz project.
 
+## How/where to fix bugs
+
+You should fix code for bugs in the lowest current active development branch. For example, the current active branches are:
+
+```
+quartz-2.3.x
+quartz-2.4.x
+quartz-3.0.x
+```
+
+Then you should fix bug in `quartz-2.3.x` branch, then merge commits upstream to other two branches. Careful with your merges so not to override code new code! In general, you can try to use git merge by branch name. We tried to keep them in sync. But if not possible, you can try to use cherry-pick the commits to merge upstream.
+
 ## Why the `./mvnw` script will not work on quartz-2.3.x branch?
 
 This branch requires JDK7 to compile. If you have not ran at least once with `./mvnw` wrapper script, then using JDK7 might result in a error when downloading Maven Wrapper. The error you might get would look like this:
