@@ -2,7 +2,7 @@ This document contains tips and notes for developers who want to contribute to Q
 
 ## How can I get started?
 
-You can help in many ways:
+Thank you so much for wanting to help this project! You can help in many ways:
 
 * Review our user forums and answer questions
 * Browse our code and give feedback
