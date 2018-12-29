@@ -1,4 +1,6 @@
-## The `./mvnw` will not work on quartz-2.3.x branch
+This document contains tips and notes for developers who want to contribute to Quartz project.
+
+## Why the `./mvnw` script will not work on quartz-2.3.x branch?
 
 This branch requires JDK7 to compile. If you have not ran at least once with `./mvnw` wrapper script, then using JDK7 might result in a error when downloading Maven Wrapper. The error you might get would look like this:
 
@@ -28,7 +30,7 @@ Exception in thread "main" javax.net.ssl.SSLException: Received fatal alert: pro
 
 The easiest solution to fix this is to use a newer JDK (8 or 11) to run once with `./mvnw -v`, and let it download the tool first. Then you can switch back to JDK7 to build your quartz.
 
-## The `./mvnw` will not work on quartz-2.2.x branch
+## Why the `./mvnw` script will not work on quartz-2.2.x branch?
 
 If you tried to build on `quartz-2.2.x` branch and get following error:
 
