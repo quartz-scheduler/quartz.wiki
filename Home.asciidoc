@@ -24,15 +24,15 @@ See http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.quartz-scheduler%22[Ma
 - http://www.quartz-scheduler.org/documentation/quartz-2.2.x/configuration[Quartz Configuration Properties Reference]
 - https://github.com/zemian/quartz-zemian-examples[Extra Quartz Examples]
 
-== Git Branches and Development Branches
+== Active development branches
 
 * master branch is currently tracking quartz-2.4.x
-* quartz-3.0.x is the 3.0 series development branch. Requires JDK11. Latest release: None - still under dev.
-* quartz-2.4.x is the 2.4 series development branch. Requires JDK8. Latest release: None - still under dev.
+* quartz-3.0.x is the 3.0 series development branch. Requires JDK11. Latest release: None (still under dev)
+* quartz-2.4.x is the 2.4 series development branch. Requires JDK8. Latest release: None (still under dev)
 * quartz-2.3.x is the 2.3 series development branch. Requires JDK7. Latest release: `quartz-2.3.0` (Apr-2017)
 * quartz-2.2.x is the 2.2 series maintenance branch. Requires JDK6. Latest release: `quartz-2.2.3` (Apr-2016)
 
-=== Deprecated and old branches
+=== Deprecated old branches
 
 * quartz-2.1.x is the 2.1 series maintenance branch. Requires JDK5. Latest release: `quartz-2.1.7` (Mar-2013)
 * quartz-2.0.x is the 2.0 series maintenance branch. Requires JDK5. Latest release: `quartz-2.0.2` (Jul-2011)
@@ -41,6 +41,5 @@ See http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22org.quartz-scheduler%22[Ma
 == What's next?
 
 https://github.com/quartz-scheduler/quartz/wiki/Quartz3Ideas[Quartz 3.x Ideas]
-
 
 
