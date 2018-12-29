@@ -3,7 +3,7 @@
 This branch requires JDK7 to compile. If you have not ran at least once with `./mvnw` wrapper script, then using JDK7 might result in a error when downloading Maven Wrapper. The error you might get would look like this:
 
 ```
-ZEMIANs-iMac:quartz-2.3.x zemian$ ./mvnw -version
+ZEMIANs-iMac:quartz-2.3.x zemian$ ./mvnw -v
 /Users/zemian/src/quartz/quartz-2.3.x
 Downloading https://repo1.maven.org/maven2/org/apache/maven/apache-maven/3.6.0/apache-maven-3.6.0-bin.zip
 
