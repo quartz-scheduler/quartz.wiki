@@ -1,4 +1,4 @@
-This document contains tips and notes for developers who want to contribute to Quartz project.
+This document contains tips and notes for anyone who wants to contribute to Quartz project.
 
 ## How can I get started?
 
