@@ -10,14 +10,14 @@ Use the following checklist before submitting a new issue:
 
 * If you are going to submit an new issue, please provide the following:
 
-  ** Clearly describe your problems.
+  - Clearly describe your problems.
 
-  ** Provide Quartz version, properties file used, DB info, and LOG output at DEBUG level if possible.
+  - Provide Quartz version, properties file used, DB info if there is any, and LOG output at DEBUG level if possible.
 
-  ** Provide a standalone test case to reproduce the problem.
+  - Provide a standalone test case to reproduce the problem.
  
-  ** Use dummy Job implementation. We will not able to help you debug your own custom job problems!
+  - Use dummy Job implementation. We will not able to help you debug your own custom job problems!
 
-  ** Do not submit test case with other libraries mixed in. Provide standalone Quartz test case only. We will not able to help you debug other libraries (eg: Spring) that uses Quartz.
+  - Do not submit test case with other libraries mixed in. Provide standalone Quartz test case only. We will not able to help you debug other libraries (eg: Spring) that uses Quartz.
 
 * This is Java Quartz Scheduler, not the .NET version! We do not support `.NET/C#` code here.
