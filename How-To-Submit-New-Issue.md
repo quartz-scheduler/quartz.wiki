@@ -1,10 +1,12 @@
-Please note that Quartz is a library, and due to nature of scheduler in general, it's difficult to debug problems with your code. So before you submit a new issue, please do some research on your own first, and prepare the needful information for the developers to help you. Else your issue will likely be close as `invalid`, `need more user info` or simply ignored.
+Please note that the Quartz is a library, and due to nature of scheduler in general, it's difficult to debug problems with your code. So before you submit a new issue, please do some research on your own first, and prepare the needful information for the developers to help you. Else your issue will likely be close as `invalid`, `need more user info` or simply ignored.
 
-As any open source project, the maintainers are volunteers, so be nice and don't be rude. Ask better and more clear question, and you will likely get a better answers!
+As any open source project, the maintainers are volunteers, so be nice and don't be rude. Ask better and more clear question, and you will likely get a better answer!
 
 Use the following checklist before submitting a new issue:
 
-* See if there is already existing issues already descriptions your problem. Try the closed issues might also help sometimes!
+* Our GitHub issues tracking is for reporting Quartz problems, not user questions! If you want to simply ask questions on Quartz usage, or help with your problem, then try our User Mailing List (Google Group).
+
+* See if there is already existing issues that describe your problem. Sometimes closed issues might help helpful information as well.
 
 * Try your problem with latest released version of Quartz. It might already have been fixed!
 
