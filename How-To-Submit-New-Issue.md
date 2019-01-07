@@ -1,3 +1,5 @@
+Please use "User Mailing List" for general question, and not the Issue tracker on GitHub. Use Issue tracker ONLY if you have found a bug or submitting feature requests.
+
 Please note that the Quartz is a library, and due to nature of scheduler in general, it's difficult to debug problems with your code. So before you submit a new issue, please do some research on your own first, and prepare the needful information for the developers to help you. Else your issue will likely be close as `invalid`, `need more user info` or simply ignored.
 
 As any open source project, the maintainers are volunteers, so be nice and don't be rude. Ask better and more clear question, and you will likely get a better answer!
