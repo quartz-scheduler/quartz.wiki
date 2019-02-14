@@ -63,7 +63,9 @@ https://www.liquibase.org
 Starting `quartz-2.3.1`, you may use Liquibase tool to setup your database for quartz. 
 The changelog xml file is located at `quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore/liquibase.quartz.init.xml`
 
-There are many way to run liquibase tool. One way is to use quartz source with maven setup like this:
+There are many way to run Liquibase tool, and one way is to use Maven plugin. Our Quartz source
+has this setup as optional Profile that you may use. First setup your Quartz database (we 
+assume you use PostgreSQL as mentioned above), then you may run maven on Quartz source like this:
 ----
 ./mvnw -pl quartz-core -P postgres-test \
  -Dliquibase.username=quartz \
@@ -72,3 +74,10 @@ There are many way to run liquibase tool. One way is to use quartz source with m
  process-resources
 ----
 
+You can also drop all the DATA and your schema in the database with `liquibase:dropAll` maven phase.
+
+NOTE: The Liquibase tool will automatically ADD two additional tables 
+(`databasechangelog` and `databasechangeloglock`) into your database schema!
+
+If you already using Liquibase tool in your existing project, then you can simply make a copy and
+include the `liquibase.quartz.init.xml` file into your project.
