@@ -56,4 +56,19 @@ org.quartz.dataSource.quartzDS.user = quartz
 org.quartz.dataSource.quartzDS.password = quartz123
 ----
 
+== Using LiquiBase Tool
+
+https://www.liquibase.org
+
+Starting `quartz-2.3.1`, you may use Liquibase tool to setup your database for quartz. 
+The changelog xml file is located at `quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore/liquibase.quartz.init.xml`
+
+There are many way to run liquibase tool. One way is to use quartz source with maven setup like this:
+----
+./mvnw -pl quartz-core -P postgres-test \
+ -Dliquibase.username=quartz \
+ -Dliquibase.password=quartz123 \
+ -Dliquibase.url=jdbc:postgresql://localhost:5432/quartz \
+ process-resources
+----
 
