@@ -2,7 +2,7 @@
 :toc-placement!:
 toc::[]
 
-== General Information
+== General Database Setup Information
 
 Quartz provides JDBC Store that you may setup to scale your scheduler solution. Here we 
 provide some general tips on some specific database vendors. These are simply getting 
