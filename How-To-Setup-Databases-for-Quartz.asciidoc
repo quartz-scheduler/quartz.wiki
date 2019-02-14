@@ -1,8 +1,9 @@
 == General Information
 
 Quartz provides JDBC Store that you may setup to scale your scheduler solution. Here we 
-provide some general getting started guide on specific database vendor. These are not intended
-for production use, but merely give you a guide.
+provide some general tips on some specific database vendors. These are simply getting 
+started guide along with Quartz setup, and you should consult your database administrator 
+to best maintain and setup your data store need. 
 
 The Quartz distribution (or the source) contains many database vendors SQL schema files 
 that's ready for you to setup a new database. You should able to find one that is matching
@@ -35,4 +36,23 @@ postgres=# create database quartz with owner quartz;
 postgres=# \c quartz quartz
 quartz=> \i quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore/tables_postgres.sql
 ----
+
+=== Quartz Configuration Examples
+----
+org.quartz.scheduler.instanceName = PostgresScheduler
+org.quartz.scheduler.instanceId = AUTO
+
+org.quartz.threadPool.class = org.quartz.simpl.SimpleThreadPool
+org.quartz.threadPool.threadCount = 4
+
+org.quartz.jobStore.class = org.quartz.impl.jdbcjobstore.JobStoreTX
+org.quartz.jobStore.driverDelegateClass = org.quartz.impl.jdbcjobstore.PostgreSQLDelegate
+org.quartz.jobStore.dataSource = quartzDS
+
+org.quartz.dataSource.quartzDS.driver = org.postgresql.Driver
+org.quartz.dataSource.quartzDS.URL = jdbc:postgresql://localhost:5432/quartz
+org.quartz.dataSource.quartzDS.user = quartz
+org.quartz.dataSource.quartzDS.password = quartz123
+----
+
 
