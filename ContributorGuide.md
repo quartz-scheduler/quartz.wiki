@@ -1,3 +1,5 @@
+:toc:
+
 This document contains tips and notes for anyone who wants to contribute to Quartz project.
 
 ## How can I get started?
@@ -15,9 +17,20 @@ Just like any GitHub project, you can get started by make a fork of our reposito
 
 ## What is CLA?
 
-Currently the Quartz is owned by Terracotta Inc. It requires all contributors to sign a Contributor Agreement License before we can accept any major change to the code. If you are interested in help us please send us a request and sign this form: http://www.quartz-scheduler.org/community/contribute.html
+CLA = Contributor Agreement License. Substantial contributions require a CLA, in this case, a [Contributor Agreement Document](https://confluence.terracotta.org/download/attachments/27918462/Terracotta%20Individual%20Contributor%20Agreement%20v4.docx) must be filled-out and sent to Terracotta (contributors@terracotta.org) – indicating that you assign the copyright of the work to the Quartz project. This document only needs to be filled out once per contributor - not once for each contribution.
 
-NOTE: If you are submitting just a small Pull Request that only has couple lines of code, then we can accept it without the CLA signed.
+For small fix, or "drive-by" contribution, you do not need CLA! The submissions such as the following would not require you to sign a CLA
+
+    * Bug fixes that have an obvious simple fix and do not change intended feature functionality;
+    * Adding logging messages or debugging output;
+    * Changes to build files;
+    * Additions and changes to test files;
+    * Minor doc additions or improvements;
+    * Spelling/grammar fixes; Correcting typos;
+    * Cleaning up comments in the code; or
+    * Changes to white space or formatting;
+
+For more details, see http://www.quartz-scheduler.org/community/contribute.html
 
 ## What IDE should I use?
 
