@@ -15,9 +15,9 @@ Just like any GitHub project, you can get started by make a fork of our reposito
 
 ## What is CLA?
 
-Currently the Quartz is owned by Terracotta Inc. It requires all contributors to sign a Contributor Agreement License before we can accept any major change to the code. If you are interested in help us please send us a request and sign this form.
+Currently the Quartz is owned by Terracotta Inc. It requires all contributors to sign a Contributor Agreement License before we can accept any major change to the code. If you are interested in help us please send us a request and sign this form: http://www.quartz-scheduler.org/community/contribute.html
 
-NOTE: If you are submitting a small Pull Request that only has couple lines of code, then we can accept it without the CLA signed.
+NOTE: If you are submitting just a small Pull Request that only has couple lines of code, then we can accept it without the CLA signed.
 
 ## What IDE should I use?
 
