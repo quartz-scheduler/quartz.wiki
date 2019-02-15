@@ -18,7 +18,7 @@ Just like any GitHub project, you can get started by make a fork of our reposito
 
 == What is CLA?
 
-CLA = Contributor Agreement License. Substantial contributions require a CLA, in this case, a [Contributor Agreement Document](https://confluence.terracotta.org/download/attachments/27918462/Terracotta%20Individual%20Contributor%20Agreement%20v4.docx) must be filled-out and sent to Terracotta (contributors@terracotta.org) – indicating that you assign the copyright of the work to the Quartz project. This document only needs to be filled out once per contributor - not once for each contribution.
+CLA = Contributor Agreement License. Substantial contributions require a CLA, in this case, a https://confluence.terracotta.org/download/attachments/27918462/Terracotta%20Individual%20Contributor%20Agreement%20v4.docx[Contributor Agreement Document] must be filled-out and sent to Terracotta (contributors@terracotta.org) – indicating that you assign the copyright of the work to the Quartz project. This document only needs to be filled out once per contributor - not once for each contribution.
 
 For small fix, or "drive-by" contribution, you do not need CLA! The submissions such as the following would not require you to sign a CLA
 
