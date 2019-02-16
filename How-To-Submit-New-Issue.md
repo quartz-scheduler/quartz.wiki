@@ -16,9 +16,11 @@ Use the following checklist before submitting a new issue:
 
   - Clearly describe your problems.
 
+  - Tell us the workload of your quartz scheduler (how many jobs do you have running, how long does each job run on avg etc.)
+
   - Provide Quartz version, properties file used, DB info if there is any, and LOG output at DEBUG level if possible.
 
-  - Provide a standalone test case to reproduce the problem.
+  - Provide a standalone test case to reproduce the problem if you can.
  
   - Use dummy Job implementation. We will not able to help you debug your own custom job problems!
 
