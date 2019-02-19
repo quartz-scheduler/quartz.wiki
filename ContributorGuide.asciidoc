@@ -1,4 +1,3 @@
-:toc:
 toc:[]
 
 This document contains tips and notes for anyone who wants to contribute to Quartz project.
