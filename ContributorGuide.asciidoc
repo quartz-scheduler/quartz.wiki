@@ -1,6 +1,8 @@
 :toc:
 
-This document contains tips and notes for anyone who wants to contribute to Quartz project.
+This is just a quick guide for anyone who is interested in contributing to Quartz project.
+
+For more details, please see link:https://github.com/quartz-scheduler/quartz/blob/master/docs/contribute.adoc[docs/contribute.adoc]
 
 == How can I get started?
 
@@ -17,9 +19,7 @@ Just like any GitHub project, you can get started by make a fork of our reposito
 
 == What is CLA?
 
-CLA = Contributor Agreement License. 
-
-For more details, see link:https://github.com/quartz-scheduler/quartz/blob/master/docs/contribute.adoc[docs/contribute.adoc]
+CLA = Contributor Agreement License.
 
 == What IDE should I use?
 
