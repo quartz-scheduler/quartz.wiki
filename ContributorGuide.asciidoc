@@ -19,7 +19,7 @@ Just like any GitHub project, you can get started by make a fork of our reposito
 
 CLA = Contributor Agreement License. 
 
-For more details, see link:docs/contribute.adoc
+For more details, see link:docs/contribute.adoc[docs/contribute.adoc]
 
 == What IDE should I use?
 
