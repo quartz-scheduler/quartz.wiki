@@ -1,0 +1,4 @@
+Here are some link to blogs related to Quartz project:
+
+* http://www.terracotta.org/blog[Terracotta Blog]
+* https://medium.com/@zemiandeng[Zemian Developer Blog]
