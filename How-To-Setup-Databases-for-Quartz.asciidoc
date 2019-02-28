@@ -42,7 +42,7 @@ postgres=# \c quartz quartz
 quartz=> \i quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore/tables_postgres.sql
 ----
 
-=== Quartz Configuration Examples
+=== Quartz Configuration for PostgreSQL Example
 ----
 org.quartz.scheduler.instanceName = PostgresScheduler
 org.quartz.scheduler.instanceId = AUTO
@@ -68,7 +68,7 @@ Starting `quartz-2.3.1`, you may use Liquibase tool to setup your database for q
 The changelog xml file is located at `quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore/liquibase.quartz.init.xml`
 
 There are many way to run Liquibase tool, and one way is to use Maven plugin. Our Quartz source
-has this setup as optional Profile that you may use. First setup your Quartz database (we 
+has this setup as optional Profile that you may use. First, setup your Quartz database (we 
 assume you use PostgreSQL as mentioned above), then you may run maven on Quartz source like this:
 ----
 ./mvnw -pl quartz-core -P postgres-test \
@@ -77,6 +77,8 @@ assume you use PostgreSQL as mentioned above), then you may run maven on Quartz 
  -Dliquibase.url=jdbc:postgresql://localhost:5432/quartz \
  process-resources
 ----
+
+Liquibase can be use for many JDBC database vendors. If you are not using PostgreSQL, then ensure you use the correct JDBC driver in `pom.xml` file and change the connection string in above command accordingly.
 
 You can also drop all the DATA and your schema in the database with `liquibase:dropAll` maven phase.
 
@@ -88,7 +90,7 @@ include the `liquibase.quartz.init.xml` file into your project.
 
 == MySQL Database
 
-=== First Time Server Setup
+=== First Time MySQL Server Setup
 
 The following example instructions is for MySQL 8 (With Zip Package)
 on a Windows + Cygwin Shell.
@@ -122,7 +124,7 @@ mysql> exit
 bin/mysql -u quartz -p quartz < quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore/tables_mysql_innodb.sql
 ----
 
-=== Quartz Configuration Examples
+=== Quartz Configuration For MySQL Example
 ----
 org.quartz.scheduler.instanceName = MySQLScheduler
 org.quartz.scheduler.instanceId = AUTO
