@@ -85,3 +85,57 @@ NOTE: The Liquibase tool will automatically ADD two additional tables
 
 If you already using Liquibase tool in your existing project, then you can simply make a copy and
 include the `liquibase.quartz.init.xml` file into your project.
+
+== MySQL Database
+
+=== First Time Server Setup
+
+The following example instructions is for MySQL 8 (With Zip Package)
+on a Windows + Cygwin Shell.
+
+----
+cd apps
+unzip mysql-8.0.15-winx64.zip
+cd mysql-8.0.15-winx64
+
+# Initialize data dir
+bin/mysqld --initialize --console
+# Note the random password generated for "root" user
+
+# Start Server
+bin/mysqld --console
+
+# Connect using another terminal as client using the random generated password
+bin/mysql -u root -p
+mysql> -- Now change root password
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'root123';
+----
+
+=== First Time Quartz Database Setup
+----
+mysql> -- Create a quartz db user and a database
+mysql> CREATE DATABASE quartz;
+mysql> CREATE USER 'quartz'@'localhost' IDENTIFIED BY 'quartz123';
+mysql> GRANT ALL ON quartz.* TO 'quartz'@'localhost';
+mysql> exit
+
+bin/mysql -u quartz -p quartz < quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore/tables_mysql_innodb.sql
+----
+
+=== Quartz Configuration Examples
+----
+org.quartz.scheduler.instanceName = MySQLScheduler
+org.quartz.scheduler.instanceId = AUTO
+
+org.quartz.threadPool.class = org.quartz.simpl.SimpleThreadPool
+org.quartz.threadPool.threadCount = 4
+
+org.quartz.jobStore.class = org.quartz.impl.jdbcjobstore.JobStoreTX
+org.quartz.jobStore.driverDelegateClass = org.quartz.impl.jdbcjobstore.StdJDBCDelegate
+org.quartz.jobStore.dataSource = quartzDS
+
+org.quartz.dataSource.quartzDS.driver = com.mysql.cj.jdbc.Driver
+org.quartz.dataSource.quartzDS.URL = jdbc:mysql://host1:33060/quartz
+org.quartz.dataSource.quartzDS.user = quartz
+org.quartz.dataSource.quartzDS.password = quartz123
+----
