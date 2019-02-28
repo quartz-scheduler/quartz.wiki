@@ -2,7 +2,7 @@
 
 This WIKI contains some developer tips and notes for Quartz project. These WIKI information might change frequently. We also have each release of the published http://www.quartz-scheduler.org/documentation[Quartz Full Documentation] separately.
 
-If you need help using Quartz, try our https://groups.google.com/forum/#!categories/quartz-scheduler[Google Group User Support List]
+If you need further help using Quartz, try our https://groups.google.com/forum/#!categories/quartz-scheduler[Google Group User Support List]
 
 == Active development branches
 
