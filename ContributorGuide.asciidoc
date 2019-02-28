@@ -39,8 +39,8 @@ You can use any programmer/text editor that makes you productive. The Quartz pro
 You should fix code for bugs in the lowest current active development branch. For example, the current active branches are:
 
 ----
+master (currently is for quartz-2.4.x)
 quartz-2.3.x
-quartz-2.4.x
 quartz-3.0.x
 ----
 
