@@ -1,6 +1,6 @@
 = Welcome to the quartz-scheduler!
 
-See https://github.com/quartz-scheduler/quartz/blob/master/docs/index.adoc[Quartz Documentation]
+See How To Submit New Issue[Quartz Full Documentation]
 
 == Active development branches
 
