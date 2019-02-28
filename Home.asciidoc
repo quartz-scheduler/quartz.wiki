@@ -1,6 +1,6 @@
 = Welcome to the quartz-scheduler!
 
-This WIKI contains some developer tips and notes for Quartz project. These WIKI information might change frequently. We also have each release of the published http://www.quartz-scheduler.org/documentation[Quartz Full Documentation].
+This WIKI contains some developer tips and notes for Quartz project. These WIKI information might change frequently. We also have each release of the published http://www.quartz-scheduler.org/documentation[Quartz Full Documentation] separately.
 
 == Active development branches
 
