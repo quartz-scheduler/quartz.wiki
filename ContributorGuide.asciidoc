@@ -15,11 +15,20 @@ Thank you so much for wanting to help this project! You can help in many ways:
 
 == How should I submit PR?
 
-Just like any GitHub project, you can get started by make a fork of our repository in your account, fix some code, commit it to your own repository, and then raise a PR against our repository. You do not need any permission to do so!
+Here are some general steps to create a Pull Request (PR):
+
+. Create a GitHub fork from https://github.com/quartz-scheduler/quartz into your own repository. (eg `https://github.com/zemian/quartz`)
+. Clone your fork and then make a branch, make changes, commit and then push it to GitHub.
+. Ensure you update the `docs/changelog.adoc` file with a summary of what you changed. We prefer you have at least a Issue opened that can associate the changes.
+. Create a Pull Request (PR) for Quartz project with your branch.
+. Ensure all the `Checks` pass from CI server.
+. Wait for review and rework if needed, then we shall merge if all look good.
 
 == What is CLA?
 
 CLA = Contributor Agreement License.
+
+Any large change or new features would require you to sign this agreement. See https://github.com/quartz-scheduler/quartz/blob/master/docs/contribute.adoc
 
 == What IDE should I use?
 
