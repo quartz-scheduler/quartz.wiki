@@ -2,6 +2,20 @@
 :toc-placement!:
 toc::[]
 
+== General Database Manual Setup Information
+
+Quartz provides JDBC Store that you may setup to scale your scheduler solution. Here we 
+provide some general tips on some specific database vendors. These are simply getting 
+started guide along with Quartz setup, and you should consult your database administrator 
+to best maintain and setup your data store need.
+
+NOTE: Please ensure you choose a better DB user password to secure your data.
+
+The Quartz distribution (or the source) contains many database vendors SQL schema files 
+that's ready for you to setup a new database. You should able to find one that is matching
+to your database vendor and use the DB tool to execute the statements to setup your database.
+The SQL files are located in `quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore` directory.
+
 == Using LiquiBase Tool
 
 https://www.liquibase.org
@@ -32,20 +46,6 @@ NOTE: The Liquibase tool will automatically ADD two additional tables
 
 If you already using Liquibase tool in your existing project, then you can simply make a copy and
 include the `liquibase.quartz.init.xml` file into your project.
-
-== General Database Manual Setup Information
-
-Quartz provides JDBC Store that you may setup to scale your scheduler solution. Here we 
-provide some general tips on some specific database vendors. These are simply getting 
-started guide along with Quartz setup, and you should consult your database administrator 
-to best maintain and setup your data store need.
-
-NOTE: Please ensure you choose a better DB user password to secure your data.
-
-The Quartz distribution (or the source) contains many database vendors SQL schema files 
-that's ready for you to setup a new database. You should able to find one that is matching
-to your database vendor and use the DB tool to execute the statements to setup your database.
-The SQL files are located in `quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore` directory.
 
 == PostgreSQL Database
 
