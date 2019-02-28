@@ -1,5 +1,7 @@
 Please use [Users Discussion](https://groups.google.com/forum/#!forum/quartz-scheduler) for general questions, and not the [Issue tracker on GitHub](https://github.com/quartz-scheduler/quartz/issues). Use Issue tracker ONLY if you think you have found a bug or submitting feature requests.
 
+Quartz has full documentation with configuration, tutorials, examples and even tips and FAQs. Please consult the http://www.quartz-scheduler.org/documentation/ website to learn more about Quartz.
+
 Please note that the Quartz is a library, and due to nature of scheduler in general, it's difficult to debug problems with your code. So before you submit a new issue, please do some research on your own first, and prepare the needful information for the developers to help you. Else your issue will likely be close as `invalid`, `need more user info` or simply ignored.
 
 As any open source project, the maintainers are volunteers, so be nice and don't be rude. Ask better and more clear question, and you will likely get a better answer!
