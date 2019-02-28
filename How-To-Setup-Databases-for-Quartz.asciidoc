@@ -34,7 +34,7 @@ assume you use PostgreSQL as mentioned above), then you may run maven on Quartz 
  -Dliquibase.username=quartz \
  -Dliquibase.password=quartz123 \
  -Dliquibase.url=jdbc:postgresql://localhost:5432/quartz \
- process-resources
+ liquibase:update
 ----
 
 Liquibase can be use for many JDBC database vendors. If you are not using PostgreSQL, then ensure you use the correct JDBC driver in `pom.xml` file and change the connection string in above command accordingly.
