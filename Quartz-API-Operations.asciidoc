@@ -28,7 +28,7 @@ Some application may choose to use Quartz Listener that will respond to events a
 
 Quartz provides some listeners that you may register into the scheduler to receive callback processing. You can listen to jobs being added or removed, triggers being fired and when a job execution is completed. These listeners are only bound to the instance of the scheduler you registered!
 
-=== Quartz RMI Server/Client Operations/Mode
+== Quartz RMI Server/Client Operations/Mode
 
 Quartz allows you to enable RMI communication. In this case the quartz "server" will listen on a port (default: `1099`) while running the scheduler as usual. A remote JVM process can connect to this quartz "server", and it will also receive the same `org.quartz.Scheduler` interface, but with different implementation obviously. Once a remote "client" is established, you can perform any job data management as usual. Care should be taken when invoking "server" mode related operations on a remote "client". Actions will affect the server immediately.
 
