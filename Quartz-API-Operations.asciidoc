@@ -1,4 +1,4 @@
-Quartz is a Java library, and you may use it to perform job data management and control the scheduler. The central API to the scheduler is the `org.quartz.Scheduler` interface, and you may get an instance with `org.quartz.impl.StdSchedulerFactory.getDefaultScheduler()`. When using this API, it is helpful to understand some terms used in regards to Quartz scheduling.
+Quartz is a Java library, and you may use it to perform job data management and control the scheduler. The central API to the scheduler is the `org.quartz.Scheduler` interface, and you may get an instance with `org.quartz.impl.StdSchedulerFactory.getDefaultScheduler()`. You should study this `org.quartz.Scheduler` interface thoroughly in JavaDoc before using Quartz. When using this API, it is helpful to understand some terms used in regards to Quartz scheduling.
 
 == Quartz Client API Operations/Mode
 
