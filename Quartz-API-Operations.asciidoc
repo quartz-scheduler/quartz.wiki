@@ -2,7 +2,7 @@ Quartz is a Java library, and you may use it to perform job data management and 
 
 == Quartz Client API Operations/Mode
 
-We refer to "client" API when you use `org.quartz.Scheduler` to manage job data only. Things such as adding, removing, rescheduling a job or trigger etc. These operations can be done on scheduler instance without having it to be started or. Obviously you may also perform job data management while the scheduler is in running mode as well.
+We refer to "client" API when you use `org.quartz.Scheduler` to manage job data only. Things such as adding, removing, rescheduling a job or trigger etc. These operations can be done on scheduler instance without having it to be started. Obviously you may also perform job data management while the scheduler is in running mode as well.
 
 Quartz client would use `org.quartz.Scheduler` instance to perform job data management and then it can exit the JVM process if it choose so. This is specially true if the store is persistence such as the `JDBCStore`.
 
@@ -24,7 +24,7 @@ Some application may choose to use Quartz Listener that will respond to events a
 
 == Quartz Listeners API
 
-Quartz provide some listeners that you may register into the scheduler to receive callback processing. You can listen to jobs being added or removed, triggers being fired and when a job execution is completed. These listeners are only bound to the instance of the scheduler you registered!
+Quartz provides some listeners that you may register into the scheduler to receive callback processing. You can listen to jobs being added or removed, triggers being fired and when a job execution is completed. These listeners are only bound to the instance of the scheduler you registered!
 
 
 
