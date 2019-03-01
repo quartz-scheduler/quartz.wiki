@@ -45,9 +45,15 @@ quartz-2.3.x (current active maintain branch for quartz-2.3.x series)
 quartz-2.2.x (inactive branch. Do not touch)
 ----
 
-Then you should fix bug in `quartz-2.3.x` branch, then merge commits upstream to other two branches. Careful with your merges so not to override code new code! In general, you can try to use git merge by branch name. We tried to keep them in sync. But if not possible, you can try to use cherry-pick the commits to merge upstream.
+Then you should fix bug in `quartz-2.3.x` branch, then merge commits upstream to other branches. Careful with your merges so not to override new code! In general, you can try to use git merge by branch name. We tried to keep them in sync. But if not possible, you can try to use cherry-pick the commits to merge upstream.
 
-== Why the `./mvnw` script will not work on quartz-2.3.x branch?
+== Some Common Build Problems
+
+=== Whey the build requires `svn` executable?
+
+Due to legacy code, we used to tight the build with `svn` command. It is now removed in latest `quartz-2.3.x` branch and should work without it.
+
+=== Why the `./mvnw` script will not work on quartz-2.3.x branch?
 
 This branch requires JDK7 to compile. If you have not ran at least once with `./mvnw` wrapper script, then using JDK7 might result in a error when downloading Maven Wrapper. The error you might get would look like this:
 
@@ -77,7 +83,7 @@ Exception in thread "main" javax.net.ssl.SSLException: Received fatal alert: pro
 
 The easiest solution to fix this is to use a newer JDK (8 or 11) to run once with `./mvnw -v`, and let it download the tool first. Then you can switch back to JDK7 to build your quartz.
 
-== Why the `./mvnw` script will not work on quartz-2.2.x branch?
+=== Why the `./mvnw` script will not work on quartz-2.2.x branch?
 
 If you tried to build on `quartz-2.2.x` branch and get following error:
 
