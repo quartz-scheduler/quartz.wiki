@@ -36,12 +36,13 @@ You can use any programmer/text editor that makes you productive. The Quartz pro
 
 == How/where to fix bugs?
 
-You should fix code for bugs in the lowest current active development branch. For example, the current active branches are:
+The general rules is new features and improvements can go to latest active branch, while bug fixes go to lowest active branch, and then merge up.
 
 ----
-master (currently is for quartz-2.4.x)
-quartz-2.3.x
-quartz-3.0.x
+master (current active branch for quartz-2.4.x series)
+quartz-2.3.x (current active maintain branch for quartz-2.3.x series)
+
+quartz-2.2.x (inactive branch. Do not touch)
 ----
 
 Then you should fix bug in `quartz-2.3.x` branch, then merge commits upstream to other two branches. Careful with your merges so not to override code new code! In general, you can try to use git merge by branch name. We tried to keep them in sync. But if not possible, you can try to use cherry-pick the commits to merge upstream.
