@@ -49,7 +49,7 @@ Then you should fix bug in `quartz-2.3.x` branch, then merge commits upstream to
 
 == Some Common Build Problems
 
-=== Whey the build requires `svn` executable?
+=== Why the build requires `svn` executable?
 
 Due to legacy code, we used to tight the build with `svn` command. It is now removed in latest `quartz-2.3.x` branch and should work without it.
 
