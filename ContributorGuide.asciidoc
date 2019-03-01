@@ -36,7 +36,7 @@ You can use any programmer/text editor that makes you productive. The Quartz pro
 
 == Which branch to fix bugs or add changes?
 
-The general rules is new features and improvements can go to latest active branch, while bug fixes go to lowest active branch, and then merge up.
+The general rules are new features and improvements can go to latest active branch, while bug fixes go to lowest active branch, and then merge up.
 
 ----
 master (current active branch for quartz-2.4.x series)
