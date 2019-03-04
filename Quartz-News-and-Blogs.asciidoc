@@ -1,0 +1,4 @@
+We have collected some bloggers and news about Quartz that you may want to follow.
+
+* http://www.terracotta.org/blog[Terracotta Blog]
+* https://zemian.github.io/tags/quartz.html[Zemian's Blog]
