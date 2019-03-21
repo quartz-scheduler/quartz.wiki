@@ -1,1 +1,0 @@
-See https://github.com/quartz-scheduler/quartz/wiki/How-to-Setup-Logging
