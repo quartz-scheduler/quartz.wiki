@@ -1,0 +1,17 @@
+When configure Quart to use JDBC Store, you may want to use a DB Connection Pool library to reuse connections to DB. Quartz comes with `c3p0` connection pool as default. You may can change to other pool provider and add their dependency as well.
+
+== Using Default `c3p0` DB Conn Pool
+
+----
+org.quartz.jobStore.class = org.quartz.impl.jdbcjobstore.JobStoreTX
+org.quartz.jobStore.driverDelegateClass = org.quartz.impl.jdbcjobstore.StdJDBCDelegate
+org.quartz.jobStore.dataSource = quartzDataSource
+org.quartz.dataSource.quartzDataSource.driver = com.mysql.jdbc.Driver
+org.quartz.dataSource.quartzDataSource.URL = jdbc:mysql://localhost:3306/quartz
+org.quartz.dataSource.quartzDataSource.user = quartz
+org.quartz.dataSource.quartzDataSource.password = quartz123
+# Default c3p0 settings
+org.quartz.dataSource.quartzDataSource.maxConnections = 8
+----
+
+== Using `HarikiCP` DB Conn Pool
