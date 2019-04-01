@@ -1,0 +1,3 @@
+List of quartz configuration samples
+
+- https://github.com/zemian/quartz-starter/tree/master/learn/src/main/resources/zemian/quartzstarter
