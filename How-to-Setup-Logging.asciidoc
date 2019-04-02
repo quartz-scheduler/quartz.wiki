@@ -22,6 +22,8 @@ The `slf4j-simple` is so simple, you don't even need to configure anything. Just
     </dependencies>
 ----
 
+Then it will default logging `INFO` level messages. If you want to see `DEBUG` verbose messages, then add this System Property `-Dorg.slf4j.simpleLogger.defaultLogLevel=DEBUG`.
+
 See https://github.com/zemian/quartz-starter/tree/master/quartz-quick-start[quartz-quick-start] example.
 
 == Using Quartz with `logback`
