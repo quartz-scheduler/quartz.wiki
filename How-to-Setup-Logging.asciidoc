@@ -62,7 +62,7 @@ Then add this `src/main/resources/logback.xml` file in your project
         <appender-ref ref="STDOUT"/>
     </root>
 
-    <logger name="zemian.quartzstarter" level="DEBUG"/>
+    <logger name="org.quartz" level="DEBUG"/>
 </configuration>
 ----
 
