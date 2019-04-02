@@ -48,7 +48,26 @@ org.quartz.dataSource.quartzDataSource.connectionTestQuery = SELECT 1
 org.quartz.dataSource.quartzDataSource.validationTimeout = 5000
 org.quartz.dataSource.quartzDataSource.idleTimeout = 0
 ----
+The For Quartz 2.3.1 or older already comes with HirakiCP dependency, so you don't need to do anything. But if you want different HirakiCP version, then you need to exclude it first, like this:
 
+----
+        <dependency>
+            <groupId>org.quartz-scheduler</groupId>
+            <artifactId>quartz</artifactId>
+            <version>2.3.1</version>
+            <exclusions>
+                <exclusion>
+                    <groupId>com.zaxxer</groupId>
+                    <artifactId>HikariCP-java7</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+        <dependency>
+          <groupId>com.zaxxer</groupId>
+          <artifactId>HikariCP</artifactId>
+          <version>3.3.1</version>
+        </dependency>
+----
 
 == Using Custom DB Conn Pool
 
