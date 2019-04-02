@@ -2,6 +2,8 @@ When configure Quart to use JDBC Store, you may want to use a DB Connection Pool
 
 == Using Default `c3p0` DB Conn Pool
 
+Example:
+
 ----
 org.quartz.jobStore.class = org.quartz.impl.jdbcjobstore.JobStoreTX
 org.quartz.jobStore.driverDelegateClass = org.quartz.impl.jdbcjobstore.StdJDBCDelegate
@@ -10,10 +12,63 @@ org.quartz.dataSource.quartzDataSource.driver = com.mysql.jdbc.Driver
 org.quartz.dataSource.quartzDataSource.URL = jdbc:mysql://localhost:3306/quartz
 org.quartz.dataSource.quartzDataSource.user = quartz
 org.quartz.dataSource.quartzDataSource.password = quartz123
-# Default c3p0 settings
-org.quartz.dataSource.quartzDataSource.maxConnections = 8
+
+# Enable C3P0 DB conn Pool (It's default anyway)
+org.quartz.dataSource.quartzDataSource.provider = c3p0
+
+# Custom c3p0 config properties. You can add more based on their docs:
+# https://www.mchange.com/projects/c3p0/#configuration_properties
+org.quartz.dataSource.quartzDataSource.maxPoolSize = 10
+org.quartz.dataSource.quartzDataSource.preferredTestQuery = SELECT 1
+org.quartz.dataSource.quartzDataSource.maxIdleTime = 0
+org.quartz.dataSource.quartzDataSource.idleConnectionTestPeriod = 50
+org.quartz.dataSource.quartzDataSource.testConnectionOnCheckin = false
 ----
 
 == Using `HarikiCP` DB Conn Pool
 
-Coming...
+Example:
+
+----
+org.quartz.jobStore.class = org.quartz.impl.jdbcjobstore.JobStoreTX
+org.quartz.jobStore.driverDelegateClass = org.quartz.impl.jdbcjobstore.StdJDBCDelegate
+org.quartz.jobStore.dataSource = quartzDataSource
+org.quartz.dataSource.quartzDataSource.driver = com.mysql.jdbc.Driver
+org.quartz.dataSource.quartzDataSource.URL = jdbc:mysql://localhost:3306/quartz
+org.quartz.dataSource.quartzDataSource.user = quartz
+org.quartz.dataSource.quartzDataSource.password = quartz123
+
+# Enable HikariCP DB conn Pool
+org.quartz.dataSource.quartzDataSource.provider = hikaricp
+
+# Custom hikaricp config properties. You can add more based on their docs:
+# https://github.com/brettwooldridge/HikariCP#configuration-knobs-baby
+org.quartz.dataSource.quartzDataSource.maximumPoolSize = 10
+org.quartz.dataSource.quartzDataSource.connectionTestQuery = SELECT 1
+org.quartz.dataSource.quartzDataSource.validationTimeout = 5000
+org.quartz.dataSource.quartzDataSource.idleTimeout = 0
+----
+
+
+== Using Custom DB Conn Pool
+
+You can write your own DB Conn Pool class that implements `org.quartz.utils.ConnectionProvider`, and 
+then let Quartz uses that.
+
+Example:
+
+----
+org.quartz.jobStore.class = org.quartz.impl.jdbcjobstore.JobStoreTX
+org.quartz.jobStore.driverDelegateClass = org.quartz.impl.jdbcjobstore.StdJDBCDelegate
+org.quartz.jobStore.dataSource = quartzDataSource
+org.quartz.dataSource.quartzDataSource.driver = com.mysql.jdbc.Driver
+org.quartz.dataSource.quartzDataSource.URL = jdbc:mysql://localhost:3306/quartz
+org.quartz.dataSource.quartzDataSource.user = quartz
+org.quartz.dataSource.quartzDataSource.password = quartz123
+
+# Enable Custom DB conn Pool
+org.quartz.dataSource.quartzDataSource.connectionProvider.class = com.example.MyConnectionProvider
+org.quartz.dataSource.quartzDataSource.propertyValue1 = 123
+org.quartz.dataSource.quartzDataSource.propertyValue2 = foo
+org.quartz.dataSource.quartzDataSource.propertyValue3 = bar
+----
