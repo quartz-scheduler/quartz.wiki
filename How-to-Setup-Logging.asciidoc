@@ -10,7 +10,7 @@ The `slf4j-simple` is so simple, you don't even need to configure anything. Just
         <dependency>
             <groupId>org.quartz-scheduler</groupId>
             <artifactId>quartz</artifactId>
-            <version>2.3.0</version>
+            <version>2.3.1</version>
         </dependency>
 
         <!-- Quartz uses SLF4J, so we need an actual logger -->
@@ -36,7 +36,7 @@ https://logback.qos.ch/[Logback] is a very popular logger implementation that is
         <dependency>
             <groupId>org.quartz-scheduler</groupId>
             <artifactId>quartz</artifactId>
-            <version>2.3.0</version>
+            <version>2.3.1</version>
         </dependency>
 
         <!-- Quartz uses SLF4J, so we need an actual logger -->
