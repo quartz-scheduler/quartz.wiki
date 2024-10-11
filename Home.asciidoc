@@ -6,15 +6,16 @@ If you need further help using Quartz, try our https://groups.google.com/forum/#
 
 == Active development branches
 
-* master is the 2.4 series development branch. Requires JDK8. Latest release: None (still under dev)
-* quartz-2.3.x is the 2.3 series development branch. Requires JDK7. Latest release: `quartz-2.3.0` (Apr-2017)
+* main is the main development branch, currently the '2.5.0' series 
+* quartz-2.4.x is the 2.4 series development branch. Requires JDK8. 
 
 == Maintenance branches (HOT FIXES ONLY)
 
+
+== Deprecated old branches (NO LONGER SUPPORTED / MAINTAINED)
+
+* quartz-2.3.x is the 2.3 series development branch. Requires JDK7. Latest release: `quartz-2.3.0` (Apr-2017)
 * quartz-2.2.x is the 2.2 series maintenance branch. Requires JDK6. Latest release: `quartz-2.2.3` (Apr-2016)
-
-== Deprecated old branches (NO LONGER SUPPORT)
-
 * quartz-2.1.x is the 2.1 series maintenance branch. Requires JDK5. Latest release: `quartz-2.1.7` (Mar-2013)
 * quartz-2.0.x is the 2.0 series maintenance branch. Requires JDK5. Latest release: `quartz-2.0.2` (Jul-2011)
 * quartz-1.8.x is the 2.0 series maintenance branch. Requires JDK5. Latest release: `quartz-1.8.6` (Jan-2012)
