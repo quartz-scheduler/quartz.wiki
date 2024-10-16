@@ -14,7 +14,9 @@ NOTE: Please ensure you choose a better DB user password to secure your data.
 The Quartz distribution (or the source) contains many database vendors SQL schema files 
 that's ready for you to setup a new database. You should able to find one that is matching
 to your database vendor and use the DB tool to execute the statements to setup your database.
-The SQL files are located in `quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore` directory.
+The SQL files are located in the source's `quartz-core/src/main/resources/org/quartz/impl/jdbcjobstore` directory.
+
+https://github.com/quartz-scheduler/quartz/tree/main/quartz/src/main/resources/org/quartz/impl/jdbcjobstore
 
 == Using LiquiBase Tool
 
