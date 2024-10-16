@@ -22,10 +22,6 @@ If you need further help using Quartz, try our https://groups.google.com/forum/#
 
 == Experimental development branches
 
-* quartz-3.0.x is the 3.0 series development branch. Requires JDK11. Latest release: None (still under dev)
-
-== What's next?
-
-https://github.com/quartz-scheduler/quartz/wiki/Quartz3Ideas[Quartz 3.x Ideas]
+* quartz-3.0.x is an  experimental series development branch. Requires JDK11. Latest release: None (still under dev)
 
 
